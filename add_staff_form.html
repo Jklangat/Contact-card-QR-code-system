@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add Staff</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/css/intlTelInput.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/intlTelInput.min.js"></script>
+    
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #e8f3ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .form-container {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        max-width: 400px;
+        width: 100%;
+        text-align: center;
+    }
+    h2 {
+        color: #003f7f;
+        margin-bottom: 20px;
+    }
+    label {
+        display: block;
+        text-align: left;
+        margin: 10px 0 5px;
+        font-weight: bold;
+        color: #333;
+    }
+    input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+    button {
+        background: #4da3ff;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s ease, transform 0.2s ease;
+        width: 100%;
+    }
+    button:hover {
+        background: #003f7f;
+        transform: scale(1.05);
+    }
+
+    .form-container .phone {
+        border-color: #4da3ff;
+        box-shadow: 0 0 5px rgba(77, 163, 255, 0.5);
+        outline: none;
+        width: 100%;
+    }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Add New Staff</h2>
+    <form action="add_staff.php" method="POST">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Position:</label>
+        <input type="text" name="position" required>
+
+        <label>Phone:</label>
+        <input id="phone" type="tel" name="phone" placeholder="Mobile Number" required>
+                <span id="phone-error" style="color:red;display:none;">Please enter a valid phone number.</span> 
+                   
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <button type="submit">Add Staff</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

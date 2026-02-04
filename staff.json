@@ -1,0 +1,53 @@
+[
+    {
+        "name": "John Doe",
+        "position": "Software Engineer",
+        "phone": "+1234567890",
+        "email": "john.doe@example.com",
+        "qr_code": "qr_codes\/john_doe.png",
+        "qr_vcard": "qr_codes\/john_doe_vcard.png"
+    },
+    {
+        "name": "Jane Smith",
+        "position": "Project Manager",
+        "phone": "+1987654321",
+        "email": "jane.smith@example.com",
+        "qr_code": "qr_codes\/jane_smith.png",
+        "qr_vcard": "qr_codes\/jane_smith_vcard.png"
+    },
+    {
+        "name": "Jared Kiprotich",
+        "position": "IT intern",
+        "phone": "0791972487",
+        "email": "jkruttoz@gmail.com",
+        "qr_code": "qr_codes\/jared_kiprotich.png",
+        "qr_vcard": "qr_codes\/jared_kiprotich_vcard.png"
+    },
+    {
+        "name": "Jared Langat",
+        "position": "IT intern",
+        "phones": [
+            "0791972487"
+        ],
+        "email": "jkruttoz@gmail.com",
+        "qr_vcard": "qr_codes\/jared_langat_vcard.png"
+    },
+    {
+        "name": "Jared Langat",
+        "position": "IT intern",
+        "phones": [
+            "0791972487",
+            "0740940834"
+        ],
+        "email": "jkruttoz@gmail.com",
+        "qr_vcard": "qr_codes\/jared_langat_vcard.png"
+    },
+    {
+        "name": "Jared Langat",
+        "position": "IT intern",
+        "phones": [
+            "+254791972487"
+        ],
+        "email": "jkruttoz@gmail.com"
+    }
+]
